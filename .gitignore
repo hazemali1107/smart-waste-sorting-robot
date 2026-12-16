@@ -1,0 +1,27 @@
+# Arduino build output
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.d
+*.o
+*.a
+*.su
+*.lbin
+*.lof
+*.lst
+*.sym
+
+# Edge Impulse library, imported through the Arduino IDE rather than committed
+waste_detection_inferencing/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

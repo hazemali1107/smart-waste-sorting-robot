@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" role="img" aria-labelledby="title">
+<title id="title">Smart Waste Sorting Robot</title>
+<defs><linearGradient id="bg"><stop stop-color="#102321"/><stop offset="1" stop-color="#173B35"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#9BD9BF" stroke-opacity=".13"/></pattern><clipPath id="view"><rect x="633" y="40" width="169" height="97" rx="13"/></clipPath></defs>
+<rect width="880" height="240" rx="20" fill="url(#bg)"/><path d="M522 0H860Q880 0 880 20V220Q880 240 860 240H522Z" fill="url(#grid)"/>
+<path d="M50 42h28" stroke="#ECB66C" stroke-width="3"/>
+<g font-family="system-ui,sans-serif"><text x="90" y="47" font-size="15" font-weight="700" letter-spacing="2.2" fill="#ECB66C">AIP TEAM  /  COMPUTER VISION</text><text x="49" y="112" fill="#F6FAF8" font-size="51" font-weight="750">Smart Waste</text><text x="49" y="166" fill="#F6FAF8" font-size="51" font-weight="750">Sorting Robot</text><text x="52" y="204" fill="#BBDED1" font-size="17">On-device image classification with ESP32-CAM</text></g>
+<g fill="none" stroke="#8DC7AF" stroke-width="2"><rect x="633" y="40" width="169" height="97" rx="13" fill="#17342F"/><path d="M648 68V55h13m113 0h13v13m0 41v13h-13m-113 0h-13v-13"/><circle cx="718" cy="88" r="26"/><circle cx="718" cy="88" r="15"/><circle cx="718" cy="88" r="5" fill="#8DC7AF"/><path d="M662 151h111m-105 0 8 57h82l9-57m-49 4v51" stroke-linecap="round" stroke-linejoin="round"/><path d="M700 176h-11m4-4-4 4 4 4m42-4h11m-4-4 4 4-4 4" stroke="#ECB66C" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g clip-path="url(#view)"><path d="M639 61h157" stroke="#8CFFD2" stroke-width="2" opacity=".65"><animateTransform attributeName="transform" type="translate" values="0 0;0 59;0 59;0 0" keyTimes="0;.66;.86;1" dur="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;.9;0;0;.65" keyTimes="0;.55;.72;.9;1" dur="4.2s" repeatCount="indefinite"/></path></g>
+<circle cx="785" cy="48" r="3" fill="#ECB66C"/>
+</svg>

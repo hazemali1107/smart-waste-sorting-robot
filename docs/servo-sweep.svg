@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 192" role="img" aria-labelledby="title">
+<title id="title">Servo calibration sweep: centre, left 45 degrees, centre, right 45 degrees, centre</title>
+<rect width="500" height="192" rx="16" fill="#102321"/>
+<g font-family="system-ui,sans-serif"><text x="22" y="24" font-size="12" font-weight="700" letter-spacing="1.6" fill="#ECB66C">CALIBRATION SWEEP</text><text x="250" y="51" text-anchor="middle" fill="#C5E2D6" font-size="13">Saved centre</text><text x="177" y="90" text-anchor="end" fill="#F1C28A" font-size="15">45° left</text><text x="323" y="90" fill="#F1C28A" font-size="15">45° right</text></g>
+<path d="M202 104A68 68 0 0 1 298 104M250 69v8m-48 27-6-6m102 6 6-6" stroke="#70A893" stroke-width="2" stroke-linecap="round" fill="none"/>
+<rect x="212" y="127" width="76" height="45" rx="8" fill="#244840" stroke="#83BBA7"/>
+<g><animateTransform attributeName="transform" type="rotate" values="0 250 146;-45 250 146;-45 250 146;0 250 146;0 250 146;45 250 146;45 250 146;0 250 146;0 250 146" keyTimes="0;.14;.25;.39;.51;.65;.75;.89;1" dur="5.6s" repeatCount="indefinite"/><path d="M250 146V91" stroke="#F7D39D" stroke-width="12" stroke-linecap="round"/><circle cx="250" cy="107" r="2.3" fill="#735726"/><circle cx="250" cy="95" r="2.3" fill="#735726"/></g>
+<circle cx="250" cy="146" r="10" fill="#DAB575"/><circle cx="250" cy="146" r="3" fill="#244840"/>
+</svg>
