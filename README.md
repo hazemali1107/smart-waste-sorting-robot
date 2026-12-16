@@ -205,3 +205,20 @@ Footage and photos from the working prototype. Each loop is trimmed to a single 
 
 **AIP Team** · Intro to Computer Vision and Robotics course project.
 
+## Team
+
+- فبرونيا ماركو — @Febronia404
+- حازم علي عاطف — @hazemali1107
+- مدحت محمد شرف — @Med7atSH
+- كريم محمود العوضي حامد — @karimelawadi
+- خالد مجدي محمد — @KhaledMagdy-1
+- ندا السيد محمد — @nada9902
+- عبدالرحمن السيد عبدالسلام — @abdelrahman26695
+- مازن محمد شعبان — @MA-Z-EN-01
+- بسمله عبدالمنعم كمال — @basmala789
+- جومانا خالد محمد — @gomanakhaled10-dotcom
+- هشام رضا فرحات — @Hisham11635
+- جنه عبدالفتاح حسانين — @ganna-abdelfattah-hasanin488-create
+- جانا هشام عبده راشد — @jaanahe27-prog
+- أحمد محمد على الفضالي — @AhmedMohamedalfdaly
+- أحمد علي عليبة — @ahmadali777-aae
