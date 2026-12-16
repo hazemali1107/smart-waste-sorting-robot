@@ -201,24 +201,20 @@ Footage and photos from the working prototype. Each loop is trimmed to a single 
 
 **2,050.00 EGP recorded total.** [Print-ready cost sheet (PDF)](docs/components-and-cost.pdf) · [Itemised table](docs/components-and-cost.md)
 
-## Credits
-
-**AIP Team** · Intro to Computer Vision and Robotics course project.
-
 ## Team
 
-- فبرونيا ماركو — @Febronia404
-- حازم علي عاطف — @hazemali1107
-- مدحت محمد شرف — @Med7atSH
-- كريم محمود العوضي حامد — @karimelawadi
-- خالد مجدي محمد — @KhaledMagdy-1
-- ندا السيد محمد — @nada9902
-- عبدالرحمن السيد عبدالسلام — @abdelrahman26695
-- مازن محمد شعبان — @MA-Z-EN-01
-- بسمله عبدالمنعم كمال — @basmala789
-- جومانا خالد محمد — @gomanakhaled10-dotcom
-- هشام رضا فرحات — @Hisham11635
-- جنه عبدالفتاح حسانين — @ganna-abdelfattah-hasanin488-create
-- جانا هشام عبده راشد — @jaanahe27-prog
-- أحمد محمد على الفضالي — @AhmedMohamedalfdaly
-- أحمد علي عليبة — @ahmadali777-aae
+- [@Febronia404](https://github.com/Febronia404)
+- [@hazemali1107](https://github.com/hazemali1107)
+- [@Med7atSH](https://github.com/Med7atSH)
+- [@karimelawadi](https://github.com/karimelawadi)
+- [@KhaledMagdy-1](https://github.com/KhaledMagdy-1)
+- [@nada9902](https://github.com/nada9902)
+- [@abdelrahman26695](https://github.com/abdelrahman26695)
+- [@MA-Z-EN-01](https://github.com/MA-Z-EN-01)
+- [@basmala789](https://github.com/basmala789)
+- [@gomanakhaled10-dotcom](https://github.com/gomanakhaled10-dotcom)
+- [@Hisham11635](https://github.com/Hisham11635)
+- [@ganna-abdelfattah-hasanin488-create](https://github.com/ganna-abdelfattah-hasanin488-create)
+- [@jaanahe27-prog](https://github.com/jaanahe27-prog)
+- [@AhmedMohamedalfdaly](https://github.com/AhmedMohamedalfdaly)
+- [@ahmadali777-aae](https://github.com/ahmadali777-aae)
