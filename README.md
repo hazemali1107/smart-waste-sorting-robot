@@ -8,7 +8,7 @@
 
 ## About
 
-This course project pairs an ESP32-CAM with an Edge Impulse image classifier and an SG-90 servo. When the firmware confirms a class across three frames, it directs cans to the left and plastic to the right, then returns the servo to its saved centre. AIP Team built the project for Introduction to Computer Vision and Robotics 2027 at the Faculty of Artificial Intelligence, Kafrelsheikh University.
+This course project pairs an ESP32-CAM with an Edge Impulse image classifier and an MG995 servo. When the firmware confirms a class across three frames, it directs cans to the left and plastic to the right, then returns the servo to its saved centre. AIP Team built the project for Introduction to Computer Vision and Robotics 2027 at the Faculty of Artificial Intelligence, Kafrelsheikh University.
 
 [How it works](#how-it-works) · [Hardware & wiring](#hardware-and-wiring) · [Firmware & setup](#firmware-and-setup) · [Media](#media) · [Cost sheet](#components-and-cost)
 
@@ -34,7 +34,7 @@ This illustrates the `s` calibration command. A normal sort moves in only the di
 | Part | Role |
 | --- | --- |
 | AI Thinker ESP32-CAM | Captures frames and runs the classifier |
-| SG-90 servo | Moves the sorting mechanism |
+| MG995 servo | Moves the sorting mechanism |
 | FTDI USB-to-serial adapter | Uploads the Arduino sketch and provides serial access |
 | Three-cell pack, switch and buck converter | Intended supply path; cell type not confirmed |
 | Breadboard, jumper wires and 470 µF capacitor | Distribute power and help smooth the 5 V rail |
@@ -51,7 +51,7 @@ This illustrates the `s` calibration command. A normal sort moves in only the di
 
 <a href="docs/wiring-top-down.pdf"><img src="docs/wiring-top-down.png" alt="Top-down wiring reference with Arabic labels for the power supply, ESP32-CAM, servo and FTDI adapter" width="530"></a>
 
-<img src="docs/servo-signal.svg" alt="Signal path illustration: the orange lead runs from ESP32-CAM GPIO 13 to the SG-90 signal input" width="690">
+<img src="docs/servo-signal.svg" alt="Signal path illustration: the orange lead runs from ESP32-CAM GPIO 13 to the MG995 signal input" width="690">
 
 ## Firmware and setup
 
