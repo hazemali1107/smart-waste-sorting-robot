@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 116" role="img" aria-labelledby="title">
-<title id="title">Servo signal only: GPIO 13 to SG-90</title>
+<title id="title">Servo signal only: GPIO 13 to MG995</title>
 <rect width="690" height="116" rx="14" fill="#102321"/>
 <g font-family="system-ui,sans-serif"><text x="16" y="22" font-size="12" font-weight="700" letter-spacing="1.7" fill="#ECB66C">SIGNAL PATH ONLY</text>
 <rect x="16" y="36" width="160" height="65" rx="9" fill="#1D423A" stroke="#75B69E"/><text x="28" y="64" font-size="18" fill="#F7FBF8" font-weight="700">ESP32-CAM</text><text x="28" y="84" font-size="14" fill="#BFE1D3">GPIO 13</text>
-<rect x="514" y="36" width="160" height="65" rx="9" fill="#1D423A" stroke="#75B69E"/><text x="530" y="64" font-size="18" fill="#F7FBF8" font-weight="700">SG-90 servo</text><text x="530" y="84" font-size="14" fill="#BFE1D3">Signal input</text></g>
+<rect x="514" y="36" width="160" height="65" rx="9" fill="#1D423A" stroke="#75B69E"/><text x="530" y="64" font-size="18" fill="#F7FBF8" font-weight="700">MG995 servo</text><text x="530" y="84" font-size="14" fill="#BFE1D3">Signal input</text></g>
 <path id="wire" d="M176 77H235Q257 77 270 58T309 39H373Q395 39 409 58T449 77H514" fill="none" stroke="#F49F50" stroke-width="3" stroke-linecap="round"/>
 <circle cx="176" cy="77" r="4" fill="#FFC185"/><circle cx="514" cy="77" r="4" fill="#FFC185"/>
 <circle cx="0" cy="0" r="5" fill="#FFF2C1" opacity="0"><animateMotion dur="2.7s" repeatCount="indefinite" path="M176 77H235Q257 77 270 58T309 39H373Q395 39 409 58T449 77H514"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.14;.78;1" dur="2.7s" repeatCount="indefinite"/></circle>
